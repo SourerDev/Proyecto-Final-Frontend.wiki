@@ -1,7 +1,5 @@
 # Properties And You
 
-Descripción del proyecto "Properties and You - Proyecto web":
-
 Properties and You es una plataforma web innovadora que tiene como objetivo facilitar la búsqueda y publicación de propiedades inmobiliarias. Nuestra plataforma proporcionará a los usuarios una experiencia fluida y eficiente al buscar y encontrar el inmueble perfecto que se adapte a sus necesidades.
 
 Con Properties and You, los usuarios podrán explorar una amplia variedad de propiedades en una interfaz intuitiva y fácil de usar. Nuestro sistema de filtrado avanzado permitirá a los usuarios refinar su búsqueda según sus preferencias específicas. Podrán filtrar las propiedades por tipo de operación (alquiler o venta), tipo de propiedad, ubicación, rango de precios y otras características relevantes.
